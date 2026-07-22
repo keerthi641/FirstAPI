@@ -1,1 +1,2 @@
 I am learning Git for Selenium Java Automation.
+I am learning Git commands practically.
